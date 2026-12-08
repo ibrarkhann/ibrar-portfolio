@@ -1,57 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ibrar Khan | DevOps Engineer</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ibrar Khan is a Cloud and DevOps Engineer helping businesses automate deployments and manage reliable AWS, Azure, and cloud infrastructure.">
+  <meta name="author" content="Ibrar Khan">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ibrar Khan | Cloud & DevOps Engineer">
+  <meta property="og:description" content="Cloud infrastructure, CI/CD automation, Docker, Kubernetes, and DevOps support.">
+  <title>Ibrar Khan | Cloud & DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <div class="hero-content fade-in">
-      <h1><i class="fas fa-laptop-code"></i> Ibrar Khan</h1>
-      <p>Certified DevOps Engineer | Azure • AWS • Linux</p>
-      <a href="#contact" class="btn">Contact Me</a>
-    </div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">IK<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+      </div>
+      <a class="button button-small" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
 
   <main>
-    <section class="about fade-in">
-      <h2><i class="fas fa-user"></i> About Me</h2>
-      <p>
-        Hello! I'm Ibrar Khan, a passionate DevOps Engineer focused on automating cloud deployments, CI/CD pipelines, and infrastructure as code.
-        I work with tools like Kubernetes, Docker, Jenkins, GitHub Actions, and cloud platforms including AWS, Azure, GCP and VPS.
-      </p>
+    <section class="hero section-pad" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR FREELANCE & CONTRACT PROJECTS</p>
+          <h1>Cloud infrastructure that works.<br><span>Deployments that scale.</span></h1>
+          <p class="hero-lead">I'm Ibrar Khan, a Cloud & DevOps Engineer with 5+ years of experience helping teams automate deployments, manage cloud infrastructure, and operate reliable production environments.</p>
+          <div class="hero-actions">
+            <a class="button" href="#contact">Discuss a project <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-tags" aria-label="Core technologies">
+            <span>AWS</span><span>Azure</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Professional summary">
+          <div class="terminal-top"><span></span><span></span><span></span><small>infra.status</small></div>
+          <div class="terminal-body">
+            <p class="terminal-muted">$ whoami</p>
+            <h2>ibrar-khan</h2>
+            <p class="terminal-muted">$ focus --areas</p>
+            <ul>
+              <li><b>01</b> Cloud infrastructure</li>
+              <li><b>02</b> CI/CD automation</li>
+              <li><b>03</b> Containers & orchestration</li>
+              <li><b>04</b> Monitoring & reliability</li>
+            </ul>
+            <p class="terminal-success">● Systems thinking. Practical automation.</p>
+          </div>
+        </aside>
+      </div>
     </section>
 
-    <section class="services fade-in">
-      <h2><i class="fas fa-tools"></i> Services</h2>
-      <div class="service-list">
-        <div class="service">
-          <h3><i class="fas fa-server"></i> DevOps Implementation</h3>
-          <p>CI/CD pipelines, infrastructure automation, and deployment using tools like Jenkins, GitHub Actions, Docker, and Kubernetes.</p>
-        </div>
-        <div class="service">
-          <h3><i class="fas fa-cloud"></i> Cloud Solutions</h3>
-          <p>Deploy and manage scalable infrastructure on AWS and Azure including virtual machines, load balancers, and databases.</p>
-        </div>
-        <div class="service">
-          <h3><i class="fas fa-lock"></i> Server Security</h3>
-          <p>Harden Linux servers, configure firewalls (UFW), secure with Fail2Ban, and manage SSL certificates.</p>
+    <section class="section-pad" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2 class="section-title">Bringing development and operations together.</h2>
+        <p class="section-lead">I work across cloud platforms, infrastructure automation, deployment pipelines, containers, and Linux environments. My focus is to make infrastructure easier to operate, deployments more repeatable, and production environments more observable.</p>
+        <p class="body-copy">I have hands-on experience with AWS, Microsoft Azure, and Google Cloud Platform, alongside tools such as Docker, Kubernetes, Terraform, Jenkins, GitLab CI/CD, GitHub Actions, Prometheus, and Grafana. I enjoy collaborating with engineering teams to troubleshoot complex issues and improve day-to-day delivery.</p>
+      </div>
+    </section>
+
+    <section class="section-pad section-muted" id="services">
+      <div class="container">
+        <p class="eyebrow">02 / SERVICES</p>
+        <h2 class="section-title">Practical DevOps support for growing teams.</h2>
+        <p class="section-intro">From a focused implementation to ongoing infrastructure support, I can help with:</p>
+        <div class="card-grid">
+          <article class="info-card"><div class="card-icon">☁</div><h3>Cloud Infrastructure</h3><p>AWS and Azure infrastructure setup, networking, compute, storage, access management, and operational support.</p></article>
+          <article class="info-card"><div class="card-icon">⟳</div><h3>CI/CD Automation</h3><p>Build and deployment pipelines with Jenkins, GitLab CI/CD, GitHub Actions, and Azure DevOps.</p></article>
+          <article class="info-card"><div class="card-icon">▦</div><h3>Docker & Kubernetes</h3><p>Application containerization, container orchestration, deployment configuration, and troubleshooting.</p></article>
+          <article class="info-card"><div class="card-icon">⌘</div><h3>Infrastructure as Code</h3><p>Infrastructure provisioning and configuration management using Terraform, Ansible, and CloudFormation.</p></article>
+          <article class="info-card"><div class="card-icon">◉</div><h3>Monitoring & Logging</h3><p>Metrics, dashboards, logs, and alerting using Prometheus, Grafana, ELK, Loki, and CloudWatch.</p></article>
+          <article class="info-card"><div class="card-icon">⌁</div><h3>Linux & Server Operations</h3><p>Linux administration, Nginx, Apache, SSL, server hardening, troubleshooting, and maintenance.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="contact fade-in" id="contact">
-      <h2><i class="fas fa-envelope"></i> Contact</h2>
-      <p>Email: <a href="mailto:ibrarjalal15@gmail.com">ibrarjalal15@gmail.com</a></p>
-      <p>WhatsApp: <a href="https://wa.me/923015802403" target="_blank">+92 301 5802403</a></p>
+    <section class="section-pad" id="skills">
+      <div class="container">
+        <p class="eyebrow">03 / TECHNICAL SKILLS</p>
+        <h2 class="section-title">Tools I work with.</h2>
+        <div class="skills-grid">
+          <div class="skill-group"><h3>Cloud</h3><p>AWS · Microsoft Azure · Google Cloud Platform</p></div>
+          <div class="skill-group"><h3>Containers</h3><p>Docker · Kubernetes · Amazon EKS · Amazon ECS · Helm</p></div>
+          <div class="skill-group"><h3>Infrastructure as Code</h3><p>Terraform · Ansible · AWS CloudFormation</p></div>
+          <div class="skill-group"><h3>CI/CD</h3><p>Jenkins · GitLab CI/CD · GitHub Actions · Bitbucket Pipelines · Azure DevOps</p></div>
+          <div class="skill-group"><h3>Monitoring & Logging</h3><p>Prometheus · Grafana · ELK Stack · Elasticsearch · Kibana · Loki · CloudWatch</p></div>
+          <div class="skill-group"><h3>Systems & Web</h3><p>Linux · Bash · Nginx · Apache</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section-muted" id="projects">
+      <div class="container">
+        <p class="eyebrow">04 / SELECTED PROJECTS</p>
+        <h2 class="section-title">Engineering work, demonstrated.</h2>
+        <p class="section-intro">These are independent portfolio lab projects being developed to demonstrate implementation approach and technical skills. They are not presented as client production engagements.</p>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-number">PROJECT 01</div>
+            <h3>AWS Infrastructure Automation</h3>
+            <p>Design and provision a sample AWS environment with Terraform, including network segmentation, compute, load balancing, and security controls.</p>
+            <div class="project-stack"><span>AWS</span><span>Terraform</span><span>VPC</span><span>EC2</span><span>ALB</span></div>
+            <span class="project-status">Portfolio lab · In progress</span>
+          </article>
+          <article class="project-card">
+            <div class="project-number">PROJECT 02</div>
+            <h3>Automated CI/CD to AWS ECS</h3>
+            <p>Create a sample container delivery workflow that builds an image, publishes it to Amazon ECR, and deploys an application to Amazon ECS.</p>
+            <div class="project-stack"><span>GitHub Actions</span><span>Docker</span><span>ECR</span><span>ECS</span></div>
+            <span class="project-status">Portfolio lab · In progress</span>
+          </article>
+          <article class="project-card">
+            <div class="project-number">PROJECT 03</div>
+            <h3>Kubernetes Monitoring Stack</h3>
+            <p>Deploy a sample workload to Kubernetes and configure metrics collection and dashboards using Prometheus and Grafana.</p>
+            <div class="project-stack"><span>Kubernetes</span><span>Helm</span><span>Prometheus</span><span>Grafana</span></div>
+            <span class="project-status">Portfolio lab · In progress</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="certifications">
+      <div class="container">
+        <p class="eyebrow">05 / CERTIFICATIONS</p>
+        <h2 class="section-title">Professional certifications.</h2>
+        <div class="cert-list">
+          <div><span class="cert-mark">MS</span><p><strong>Microsoft Certified: DevOps Engineer Expert</strong><small>AZ-400</small></p></div>
+          <div><span class="cert-mark">MS</span><p><strong>Microsoft Certified: Azure Administrator Associate</strong><small>AZ-104</small></p></div>
+          <div><span class="cert-mark">AWS</span><p><strong>AWS Certified Cloud Practitioner</strong><small>CLF-C01</small></p></div>
+        </div>
+        <p class="small-note">Certification status and validity should be kept current on the relevant credential records.</p>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">06 / CONTACT</p>
+          <h2 class="section-title">Have a cloud or DevOps challenge?</h2>
+          <p class="section-lead">Tell me what you're building, deploying, or trying to improve. Let's discuss whether I can help.</p>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:ibrarjalal15@gmail.com"><span>Email</span><strong>ibrarjalal15@gmail.com ↗</strong></a>
+          <a href="https://wa.me/923015802403" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>+92 301 5802403 ↗</strong></a>
+          <a href="https://www.linkedin.com/in/ibrar-khan-a409501ab" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Connect with me ↗</strong></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2025 Ibrar Khan | DevOps Portfolio</p>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Ibrar Khan</span>
+      <span>Cloud & DevOps Engineering</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
   </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>

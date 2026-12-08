@@ -1,15 +1,19 @@
-# Ibrar Khan - DevOps Engineer Portfolio
+# Ibrar Khan — Cloud & DevOps Engineer Portfolio
 
-This is my personal GitHub Pages portfolio showcasing my skills, certifications, and contact info.
+Static HTML/CSS portfolio designed for GitHub Pages.
 
-## 🔧 Technologies Used
-- HTML5 & CSS3
-- Font Awesome Icons
-- GitHub Pages
+## Files
+- `index.html` — page structure and content
+- `style.css` — responsive styling
 
-## 📡 Live Site
-👉 [View Live Portfolio](https://ibrarkhann.github.io/ibrar-portfolio/)
+## Deploy with GitHub Pages
+1. Review the content in `index.html`, especially contact details and certification status.
+2. Replace the existing `index.html` and `style.css` in your repository with these files.
+3. Commit and push to the branch/folder configured in GitHub Pages.
+4. Open the live site and test desktop and mobile layouts.
 
-## 📬 Contact
-- Email: ibrarjalal15@gmail.com
-- WhatsApp: +923015802403
+## Portfolio project status
+The three project cards are explicitly labelled as portfolio labs in progress. Update their status and add repository/demo links only after each project is implemented and documented.
+
+## Technologies
+HTML5, CSS3, Google Fonts, GitHub Pages.
